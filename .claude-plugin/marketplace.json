@@ -1,0 +1,153 @@
+{
+  "name": "design-skills",
+  "description": "Skills for building websites and iPhone apps that do not look AI-generated.",
+  "owner": {
+    "name": "Great Minds AI"
+  },
+  "plugins": [
+    {
+      "name": "web-kit",
+      "source": "./plugins/web-kit",
+      "description": "Everything for websites, in one install.",
+      "author": {
+        "name": "Great Minds AI"
+      },
+      "category": "design"
+    },
+    {
+      "name": "ios-kit",
+      "source": "./plugins/ios-kit",
+      "description": "Everything for iPhone and iPad apps, in one install.",
+      "author": {
+        "name": "Great Minds AI"
+      },
+      "category": "design"
+    },
+    {
+      "name": "deslop",
+      "source": "./plugins/deslop",
+      "description": "UI, forms, copy, iOS and children's app design without the AI look.",
+      "author": {
+        "name": "Great Minds AI"
+      },
+      "category": "design"
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
+      },
+      "description": "Design, critique, polish and audit interfaces with one skill and many commands.",
+      "author": {
+        "name": "Paul Bakaus"
+      },
+      "category": "design",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/frontend-design"
+      },
+      "description": "Distinctive visual direction for new interfaces.",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "design",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/web-design-guidelines"
+      },
+      "description": "Checks UI code against Vercel's Web Interface Guidelines.",
+      "author": {
+        "name": "Vercel"
+      },
+      "category": "design",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "web-quality-skills",
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/web-quality-skills"
+      },
+      "description": "Speed, accessibility, SEO and best-practice audits.",
+      "author": {
+        "name": "Addy Osmani"
+      },
+      "category": "design",
+      "homepage": "https://github.com/addyosmani/web-quality-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "swiftui-pro",
+      "source": {
+        "source": "github",
+        "repo": "twostraws/SwiftUI-Agent-Skill"
+      },
+      "description": "Reviews SwiftUI code for modern APIs, maintainability and performance.",
+      "author": {
+        "name": "Paul Hudson"
+      },
+      "category": "development",
+      "homepage": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+      "license": "MIT"
+    },
+    {
+      "name": "swiftui-expert",
+      "source": {
+        "source": "github",
+        "repo": "AvdLee/SwiftUI-Agent-Skill"
+      },
+      "description": "SwiftUI state, composition, performance and Liquid Glass.",
+      "author": {
+        "name": "Antoine van der Lee"
+      },
+      "category": "development",
+      "homepage": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+      "license": "MIT"
+    },
+    {
+      "name": "react-best-practices",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/react-best-practices"
+      },
+      "description": "Optional: React and Next.js performance rules.",
+      "author": {
+        "name": "Vercel"
+      },
+      "category": "development",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "svelte",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sveltejs/ai-tools.git",
+        "path": "plugins/claude/svelte"
+      },
+      "description": "Optional: Svelte 5 documentation, code checks and best practices.",
+      "author": {
+        "name": "Svelte"
+      },
+      "category": "development",
+      "homepage": "https://github.com/sveltejs/ai-tools",
+      "license": "MIT"
+    }
+  ]
+}

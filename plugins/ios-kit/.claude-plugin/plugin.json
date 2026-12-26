@@ -1,0 +1,14 @@
+{
+  "name": "ios-kit",
+  "version": "1.0.0",
+  "description": "Installs everything for building iPhone and iPad apps: deslop, swiftui-pro and swiftui-expert.",
+  "author": {
+    "name": "Great Minds AI"
+  },
+  "homepage": "https://github.com/Great-Minds-AI/design-skills",
+  "dependencies": [
+    "deslop",
+    "swiftui-pro",
+    "swiftui-expert"
+  ]
+}
